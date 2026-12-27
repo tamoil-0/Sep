@@ -15,6 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/cursos", priority: 0.9 },
     { path: "/ai-design-thinking", priority: 0.95 },
     { path: "/silp", priority: 0.9 },
+    { path: "/seedpath", priority: 0.9 },
     { path: "/precios", priority: 0.9 },
     { path: "/voluntariado", priority: 0.8 },
     { path: "/colegios", priority: 0.8 },
