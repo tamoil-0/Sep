@@ -543,6 +543,34 @@ export interface Database {
         created_at: string;
       }>;
 
+      seedpath_payment: Table<{ id: boolean; phone: string; holder: string }>;
+      seedpath_registrations: Table<{
+        id: string;
+        created_at: string;
+        kind: "preinscripcion" | "inscripcion" | "mentor";
+        status: string;
+        full_name: string;
+        email: string;
+        phone: string;
+        consent_at: string;
+        is_minor: boolean;
+        guardian_name: string | null;
+        guardian_contact: string | null;
+        guardian_authorized_at: string | null;
+        profile: string | null;
+        region: string | null;
+        career: string | null;
+        program: string | null;
+        amount_cents: number | null;
+        method: string | null;
+        operation_code: string | null;
+        voucher_path: string | null;
+        profession: string | null;
+        experience_years: number | null;
+        linkedin: string | null;
+        topic: string | null;
+      }>;
+
       newsletter_subscribers: Table<{
         id: string;
         email: string;
@@ -619,6 +647,7 @@ export interface Database {
     };
     /** Vistas de analítica (migración 0009). Solo lectura. */
     Views: {
+      seedpath_career_counts: Table<{ career: string; total: number }>;
       /** Ficha pública mínima (migración 0015). Sin correo, teléfono ni documento. */
       public_profiles: Table<{
         id: string;

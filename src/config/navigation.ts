@@ -30,6 +30,11 @@ export const marketingNav: NavItem[] = [
         description: "Social Impact Leadership Program — 6 semanas, programa insignia.",
       },
       {
+        label: "Seedpath",
+        href: "/seedpath",
+        description: "Explora carreras con jóvenes profesionales. Un spin-off de SEP.",
+      },
+      {
         label: "Para docentes",
         href: "/docentes",
         description: "Metodologías activas para llevar a tu aula.",
@@ -90,6 +95,7 @@ export const footerNav = {
     { label: "AI Design Thinking", href: "/ai-design-thinking" },
     { label: "Cursos gratuitos", href: "/cursos" },
     { label: "SILP", href: "/silp" },
+    { label: "Seedpath", href: "/seedpath" },
     { label: "Programa docente", href: "/docentes" },
     { label: "Eventos", href: "/eventos" },
     { label: "Convocatorias", href: "/convocatorias" },
@@ -164,6 +170,7 @@ export const appNav: Record<UserRole, NavItem[]> = {
     { label: "Usuarios", href: "/admin/usuarios", icon: "Users" },
     { label: "Cursos", href: "/admin/cursos", icon: "BookOpen" },
     { label: "Inscripciones", href: "/admin/inscripciones", icon: "ClipboardList" },
+    { label: "Seedpath", href: "/admin/seedpath", icon: "Sprout" },
     { label: "Certificados", href: "/admin/certificados", icon: "Award" },
     { label: "Pagos", href: "/admin/pagos", icon: "CreditCard" },
     { label: "Postulaciones", href: "/admin/postulaciones", icon: "Inbox" },

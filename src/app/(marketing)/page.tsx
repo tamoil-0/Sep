@@ -31,6 +31,8 @@ import { ArrowLink } from "@/components/ui/arrow-link";
 import { CertificateOptions } from "@/components/marketing/certificate-options";
 import { Laptop, PantallaCertificado, PantallaLeccion, Telefono } from "@/components/maquetas/maquetas";
 import { MotivoSemilla } from "@/components/brand/motivo-semilla";
+import { SeedpathLogo } from "@/components/brand/seedpath";
+import { seedpath } from "@/config/seedpath";
 import {
   ExperienceGallery,
   HeroPhoto,
@@ -154,6 +156,24 @@ export default function HomePage() {
               </div>
             ))}
           </dl>
+        </Container>
+      </section>
+
+      <section aria-label="Seedpath" className="border-b border-line bg-violeta-50 py-8">
+        <Container size="wide" className="flex flex-col items-start gap-5 md:flex-row md:items-center md:gap-8">
+          <div className="shrink-0">
+            <SeedpathLogo />
+            <p className="mt-1 text-body-sm font-medium text-acento">Un spin-off de SEP</p>
+          </div>
+          <div className="flex-1 md:border-l md:border-violeta-200 md:pl-8">
+            <h2 className="font-display text-h4 font-semibold text-ink">
+              Explora carreras con jóvenes profesionales
+            </h2>
+            <p className="mt-1 text-body-sm text-slate-ui">
+              Primer webinar de {seedpath.career} · {seedpath.webinarDate}
+            </p>
+          </div>
+          <Button href="/seedpath">Conocer Seedpath <ArrowRight aria-hidden /></Button>
         </Container>
       </section>
 
